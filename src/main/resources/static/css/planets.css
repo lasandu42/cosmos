@@ -219,6 +219,8 @@
 
 .tool-gravity   { --tool-color: rgba(92, 247, 255, 0.35); --tool-glow: rgba(92, 247, 255, 0.35); }
 .tool-blackhole { --tool-color: rgba(123, 47, 247, 0.5);  --tool-glow: rgba(123, 47, 247, 0.45); }
+.tool-apod { --tool-color: rgba(232, 193, 90, 0.5);  --tool-glow: rgba(232, 193, 90, 0.4); }
+.tool-cern { --tool-color: rgba(255, 120, 80, 0.5);  --tool-glow: rgba(255, 120, 80, 0.4); }
 
 .tool-link:hover {
     transform: translateY(-3px);
